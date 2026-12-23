@@ -1,0 +1,13 @@
+{
+  "panel": "http://localhost:3000",
+  "jeton": "",
+  "pont": 30189,
+  "serveurs": [
+    {
+      "id": "identifiant du serveur dans le panel",
+      "base": "C:\\chemin\\vers\\joqer-base",
+      "sauvegardeHeures": 24,
+      "temoins": []
+    }
+  ]
+}

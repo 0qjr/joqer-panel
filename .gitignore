@@ -1,0 +1,6 @@
+# Secrets et données
+.env
+agent/agent.json
+/donnees/
+/sauvegardes/
+node_modules/

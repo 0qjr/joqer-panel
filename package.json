@@ -1,0 +1,15 @@
+{
+  "name": "joqer-panel",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Panel web et agent des serveurs Joqer",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "installer": "node --disable-warning=ExperimentalWarning outils/installer.js",
+    "panel": "node --disable-warning=ExperimentalWarning panel/serveur.js",
+    "agent": "node agent/agent.js",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.js"
+  }
+}
